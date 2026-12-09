@@ -4,31 +4,33 @@
 
 Author: Damien MATTEI
 
-TL;DR:
+Scheme+ is available for five Scheme implementations: Racket, Guile, Kawa, CHICKEN and Chez Scheme.
 
-Download,clone:
+Download, clone or install:
 
-[Curly Infix reader (works also for prefix and postfix)](https://github.com/damien-mattei/curly-infix)\
 [Scheme+ for Racket](https://github.com/damien-mattei/Scheme-PLUS-for-Racket)
-
-or install as Racket packages:
-
-[Curly Infix reader via package manager](https://pkgs.racket-lang.org/package/curly-infix)\
-[Scheme+ for Racket via package manager](https://pkgs.racket-lang.org/package/Scheme-PLUS-for-Racket)
+([package](https://pkgs.racket-lang.org/package/Scheme-PLUS-for-Racket): `raco pkg install Scheme-PLUS-for-Racket`).
+One package contains Scheme+, the readers SRFI 105 (curly infix) and SRFI 110 (sweet-expressions), and the languages
+curly-infix and infix-sweet.\
+[Scheme+ for Guile](https://github.com/damien-mattei/Scheme-PLUS-for-Guile)\
+[Scheme+ for Kawa](https://github.com/damien-mattei/Scheme-PLUS-for-Kawa)\
+[Scheme+ for CHICKEN](https://github.com/damien-mattei/Scheme-PLUS-for-Chicken)
+(egg: `chicken-install scheme-plus`)\
+[Scheme+ for Chez Scheme](https://github.com/damien-mattei/Scheme-PLUS-for-Chez)
 
 <br>
 
-Full list of Scheme+ implementations and Infix (Prefix,Postfix) parsers:
+Documentation (for Racket, but most of it applies to the other implementations):
 
-[SRFI-105 Curly Infix for Racket](https://github.com/damien-mattei/SRFI-105-for-Racket)\
-[Scheme+ for Racket](https://github.com/damien-mattei/Scheme-PLUS-for-Racket)\
-[Scheme+ for Racket via package manager](https://pkgs.racket-lang.org/package/Scheme-PLUS-for-Racket)\
-[Scheme+ for Racket for R6RS](https://github.com/damien-mattei/Scheme-PLUS-for-Racket-R6RS)\
-[Scheme+ for Racket for R6RS via package manager](https://pkgs.racket-lang.org/package/Scheme-PLUS-for-Racket-R6RS)\
-[SRFI-110 Curly Infix for Racket](https://github.com/damien-mattei/SRFI-110-for-Racket)\
-\
-[Scheme+ for Guile](https://github.com/damien-mattei/Scheme-PLUS-for-Guile)\
-[Scheme+ for Kawa](https://github.com/damien-mattei/Scheme-PLUS-for-Kawa)
+[Scheme+ manual](https://docs.racket-lang.org/Scheme-PLUS-for-Racket/index.html)
+([mirror](https://damien-mattei.github.io/Scheme-PLUS-for-Racket/Scheme-PLUS-for-Racket.html))
+
+<br>
+
+Older version:
+
+[Scheme+ for Racket for R6RS](https://github.com/damien-mattei/Scheme-PLUS-for-Racket-R6RS) (version 9.7, no longer
+maintained)
 
 
 Highlight syntax for Emacs and Aquamacs, add this to your config file:
@@ -36,7 +38,7 @@ Highlight syntax for Emacs and Aquamacs, add this to your config file:
 ```lisp
 (font-lock-add-keywords 'scheme-mode
   '(("\\<\\(todo\\)" 1 font-lock-warning-face prepend)
-    ("\\<\\(define\\|define+\\|def\\|def+\\|return\\|return-rec\\|<-\\|condx\\|then\\|else\\)\\>" . font-lock-keyword-face)))
+    ("\\<\\(define\\|def\\|return\\|return-rec\\|<-\\|condx\\|then\\|else\\)\\>" . font-lock-keyword-face)))
 ```
 
 
