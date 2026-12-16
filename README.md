@@ -54,5 +54,10 @@ and may be incomplete: the source code is the reference.
 
 ![Scheme+ schema](https://github.com/damien-mattei/Scheme-PLUS/blob/main/doc/images/infix-with-precedence-to-prefix-V8.jpg "Scheme+ infix with precedence to prefix schema")
 
+<br>
+<br>
+
+![Scheme+ schema](https://github.com/damien-mattei/Scheme-PLUS/blob/main/doc/images/annot.jpg "Scheme+ type annotation and inference schema")
+
 
 
