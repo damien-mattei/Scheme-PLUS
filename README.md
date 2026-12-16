@@ -4,7 +4,7 @@
 
 Author: Damien MATTEI
 
-Scheme+ is available for five Scheme implementations: Racket, Guile, Kawa, CHICKEN and Chez Scheme.
+Scheme+ is available for six Scheme implementations: Racket, Guile, Kawa, CHICKEN, Chez Scheme and Gambit.
 
 Download, clone or install:
 
@@ -16,7 +16,8 @@ curly-infix and infix-sweet.\
 [Scheme+ for Kawa](https://github.com/damien-mattei/Scheme-PLUS-for-Kawa)\
 [Scheme+ for CHICKEN](https://github.com/damien-mattei/Scheme-PLUS-for-Chicken)
 (egg: `chicken-install scheme-plus`)\
-[Scheme+ for Chez Scheme](https://github.com/damien-mattei/Scheme-PLUS-for-Chez)
+[Scheme+ for Chez Scheme](https://github.com/damien-mattei/Scheme-PLUS-for-Chez)\
+[Scheme+ for Gambit](https://github.com/damien-mattei/Scheme-PLUS-for-Gambit)
 
 <br>
 
