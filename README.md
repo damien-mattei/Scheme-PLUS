@@ -43,12 +43,16 @@ Highlight syntax for Emacs and Aquamacs, add this to your config file:
 ```
 
 
+The diagrams below and in [doc/images](https://github.com/damien-mattei/Scheme-PLUS/tree/main/doc/images) (their
+LibreOffice Draw sources are in [doc](https://github.com/damien-mattei/Scheme-PLUS/tree/main/doc)) may not be up to date
+and may be incomplete: the source code is the reference.
+
 ![Scheme+ schema](https://github.com/damien-mattei/Scheme-PLUS/blob/main/doc/images/schema-scheme%2B.jpg "Scheme+ schema")
 
 <br>
 <br>
 
-![Scheme+ schema](https://github.com/damien-mattei/Scheme-PLUS/blob/main/doc/images/infix-with-precedence-to-prefix-V7.jpg "Scheme+ infix with precedence to prefix schema")
+![Scheme+ schema](https://github.com/damien-mattei/Scheme-PLUS/blob/main/doc/images/infix-with-precedence-to-prefix-V8.jpg "Scheme+ infix with precedence to prefix schema")
 
 
 
