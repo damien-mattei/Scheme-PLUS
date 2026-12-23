@@ -4,7 +4,7 @@
 
 Author: Damien MATTEI
 
-Scheme+ is available for twelve Scheme implementations: Racket, Guile, Kawa, CHICKEN, Chez Scheme, Gambit, MIT Scheme, Loko Scheme, Gauche, Larceny, s7 and Gerbil.
+Scheme+ is available for thirteen Scheme implementations: Racket, Guile, Kawa, CHICKEN, Chez Scheme, Gambit, MIT Scheme, Loko Scheme, Gauche, Larceny, s7, Gerbil and Cyclone.
 
 Download, clone or install:
 
@@ -23,7 +23,8 @@ curly-infix and infix-sweet.\
 [Scheme+ for Gauche](https://github.com/damien-mattei/Scheme-PLUS-for-Gauche)\
 [Scheme+ for Larceny](https://github.com/damien-mattei/Scheme-PLUS-for-Larceny)\
 [Scheme+ for s7](https://github.com/damien-mattei/Scheme-PLUS-for-s7)\
-[Scheme+ for Gerbil](https://github.com/damien-mattei/Scheme-PLUS-for-Gerbil)
+[Scheme+ for Gerbil](https://github.com/damien-mattei/Scheme-PLUS-for-Gerbil)\
+[Scheme+ for Cyclone](https://github.com/damien-mattei/Scheme-PLUS-for-Cyclone)
 
 <br>
 
